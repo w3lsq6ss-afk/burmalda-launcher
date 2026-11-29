@@ -1,16 +1,16 @@
 {
-  "version": "2.7.5",
+  "version": "2.8",
   "min_supported": "2.0",
-  "published": "2026-11-24T17:54:03Z",
+  "published": "2026-11-29T17:05:04Z",
   "channel": "stable",
   "notes": {
-    "ru": "2.7.5: новый внутриигровой оверлей в стиле лаунчера: фирменная шапка BURMALDA, вкладки Деревья, Погода и HUD без стандартной рамки. В Погоде — круглые превью для всех 10 пресетов, слайдеры показывают значение над ползунком. Обновление ставится поверх старой версии: настройки и vpk_skinchanger.cfg сохраняются. В релизе сетап 2.7.5 и portable-архив.",
-    "en": "2.7.5: a new in-game overlay in the launcher's style: the BURMALDA header, Trees, Weather and HUD tabs without the default window frame. Weather cards now show round previews for all 10 presets, and sliders display their value above the track. The update installs over the previous version and keeps your settings and vpk_skinchanger.cfg. The release includes the 2.7.5 setup and a portable zip."
+    "ru": "Киллистилер на все способности и предметы с индикатором нехватки урона, автостоп крипов (V), автоластхит/денай (C) с кругом радиуса атаки и движением к курсору, фикс просадок FPS в GestureLayerCopyHook и гарантированное обновление встроенной DLL.",
+    "en": "Expanded killstealer to all damaging hero abilities and items with missing-damage indicator, added hold-to-use creep block (V) and auto last-hit/deny (C) with attack-range circle and move-to-cursor, fixed GestureLayerCopyHook FPS drops, and prioritized bundled DLL on update."
   },
   "exe": {
-    "url": "https://github.com/w3lsq6ss-afk/burmalda-launcher/releases/download/v2.7.5/burmalda_changer.exe",
-    "size": 25056370,
-    "sha256": "a51e47371b4f3bbc0b8a095c809fc037186d522fd949887da9adbc6fc2538eb3"
+    "url": "https://github.com/w3lsq6ss-afk/burmalda-launcher/releases/download/v2.8/burmalda_changer.exe",
+    "size": 26607048,
+    "sha256": "05038c36f0f3ae5efd415e11c78729a314d2be95c347940e13bb140e41dd1cfd"
   },
-  "sig": "9680e5c0253b768dc6e55bcfae3ba007acfd54ad7d5409e3d110bb34d421c488be8cebc5f8c6176c22d22efc735a3dbe0727ba725372719eb100b3cf27512303"
+  "sig": "de967908988db6639be6341c83db433517f5d84382302381f230e5f9879bc34dc4c53a78b58784e8764673cf7cb754fc85f8ab3ee55d4968754bb8fccb4c6e01"
 }
