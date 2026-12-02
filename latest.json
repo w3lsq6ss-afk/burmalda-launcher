@@ -1,16 +1,16 @@
 {
-  "version": "2.9",
+  "version": "3.0",
   "min_supported": "2.0",
-  "published": "2026-11-30T17:09:22Z",
+  "published": "2026-12-02T14:40:43Z",
   "channel": "stable",
   "notes": {
-    "ru": "Фикс DotaHud для киллстилера, автоабуз Armlet of Mordiggian и автододж способностей и снарядов (Counterspell, Phase Shift, Manta, Eul, Lotus, BKB).",
-    "en": "Fixed DotaHud context lookup for killstealer, added Auto Armlet toggle and AutoDodge (Counterspell, Phase Shift, Manta, Eul, Lotus, BKB)."
+    "ru": "Умное комбо как в Umbrella: упреждение скиллшотов, цепочка контроля, обход защит и тайминги под Eul/Astral, орбволкер, безопасный Blink, 5 пресетов Invoker с быстрым переключением, автосанстрайк и автосферы.",
+    "en": "Umbrella-style combo engine: skillshot prediction, smart disable chaining, protection checks and Eul/Astral timing, orbwalker, safe Blink, 5 Invoker presets with quick-switch, Auto Sun Strike and Auto Orbs."
   },
   "exe": {
-    "url": "https://github.com/w3lsq6ss-afk/burmalda-launcher/releases/download/v2.9/burmalda_changer.exe",
-    "size": 26617617,
-    "sha256": "d6305fe85324c75bc023354c0852bb1ee563ad6c4d5026ee16b10affa0d74eb9"
+    "url": "https://github.com/w3lsq6ss-afk/burmalda-launcher/releases/download/v3.0/burmalda_changer.exe",
+    "size": 31357546,
+    "sha256": "bdf6740ccac5216bc1a475faf04fa662189769a3192d3c0e6790ccb11ca52254"
   },
-  "sig": "987f9d1cdc600b0e9cea14f827961724123486a66fdf64673037c436941801c719e275d26957a966a0fcdf27ec99ec5718eff5ff20de89e2a1ad818816f37305"
+  "sig": "40a913618f50392cdbdb67d422fdab315335c9315207246cd8eae9f92294d0167c7cb8fde92b7cf2fa38fdd34e14896b04e8b2f947316df4c40739aa332f5b0e"
 }
